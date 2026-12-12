@@ -97,15 +97,15 @@
     --sage:       #9CC194;   /* verde mais escuro (canto do logo) */
     --ink:        #10281B;
     --ink-soft:   #3F5646;
-    --forest:     #145C34;
+    --forest:     #107030;   /* verde do novo logotipo */
     --forest-deep:#0D3A24;
-    --forest-br:  #3C9767;
-    --blue:       #1B0FA0;   /* azul da marca */
-    --blue-br:    #3B4CD9;   /* azul dos contornos e destaques */
+    --forest-br:  #3E9B3F;
+    --blue:       #103090;   /* azul profundo do novo logotipo */
+    --blue-br:    #1050D0;   /* azul vivo do novo logotipo (destaques) */
     --line:       rgba(16,40,27,0.14);
     --line-hi:    rgba(16,40,27,0.30);
 
-    --header-h: 88px;
+    --header-h: 96px;
     --gutter: clamp(1.25rem,5vw,4rem);
 
     --font-display: 'Playfair Display','Noto Serif SC',serif;
@@ -183,7 +183,7 @@
     display:flex; align-items:center; justify-content:space-between; gap:1.5rem;
   }
   .brand{display:flex; align-items:center; flex:none;}
-  .brand-logo{height:46px; width:auto;}
+  .brand-logo{height:64px; width:auto;}
 
   .nav-group{display:flex; align-items:center;}
   .site-nav{display:flex; gap:clamp(1rem,2vw,2rem);}
@@ -220,7 +220,7 @@
     color:var(--forest-deep); border-radius:50%;
     transition:color 0.2s ease, background 0.2s ease;
   }
-  .social-row a:hover{color:var(--blue-br); background:rgba(59,76,217,0.08);}
+  .social-row a:hover{color:var(--blue-br); background:rgba(16,80,208,0.08);}
   .social-row svg{width:26px; height:26px;}
 
   #nav-toggle{display:none;}
@@ -249,7 +249,7 @@
     .header-tools{gap:0;}
     .lang-toggle{gap:0.1rem;}
     .lang-btn{min-width:2.2rem; padding:0.45rem 0.4rem; font-size:0.7rem;}
-    .brand-logo{height:38px;}
+    .brand-logo{height:46px;}
   }
 
   /* ---------------- ABERTURA ---------------- */
@@ -357,8 +357,8 @@
   }
 
   /* motivos geométricos só com contorno (duas variantes, alternadas) */
-  .art-a{--art:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 112' fill='none' stroke='%233B4CD9' stroke-width='1.6' stroke-linejoin='round'%3E%3Ccircle cx='92' cy='56' r='46'/%3E%3Ccircle cx='28' cy='34' r='14'/%3E%3C/svg%3E");}
-  .art-b{--art:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 112' fill='none' stroke='%233B4CD9' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M58 10 L104 56 L58 102 L12 56 Z'/%3E%3Ccircle cx='116' cy='30' r='16'/%3E%3C/svg%3E");}
+  .art-a{--art:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 112' fill='none' stroke='%231050D0' stroke-width='1.6' stroke-linejoin='round'%3E%3Ccircle cx='92' cy='56' r='46'/%3E%3Ccircle cx='28' cy='34' r='14'/%3E%3C/svg%3E");}
+  .art-b{--art:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 112' fill='none' stroke='%231050D0' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M58 10 L104 56 L58 102 L12 56 Z'/%3E%3Ccircle cx='116' cy='30' r='16'/%3E%3C/svg%3E");}
 
   /* ---------- CAPAS: foto de cada secção (edita aqui) ----------
      Todas as imagens ficam em assets/images/ e começam por "capa-".
@@ -440,7 +440,7 @@
     transition:border-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
     display:block; width:100%;
   }
-  .collection-card:hover{border-color:var(--blue-br); transform:translateY(-3px); box-shadow:6px 6px 0 rgba(59,76,217,0.14);}
+  .collection-card:hover{border-color:var(--blue-br); transform:translateY(-3px); box-shadow:6px 6px 0 rgba(16,80,208,0.14);}
   .collection-card.static{cursor:default; background:transparent; border-style:dashed;}
   .collection-card.static:hover{border-color:var(--line-hi); transform:none; box-shadow:none;}
   .collection-card h3{font-size:1.6rem; margin-bottom:0.8rem;}
@@ -580,7 +580,7 @@
     padding:clamp(3.5rem,7vw,5rem) 0 2.2rem;
   }
   .footer-inner{text-align:center;}
-  .footer-inner img{height:38px; margin:0 auto 1.3rem; filter:brightness(0) invert(1); opacity:0.92;}
+  .footer-inner img{height:64px; margin:0 auto 1.3rem; filter:brightness(0) invert(1); opacity:0.92;}
   .footer-inner p.tag{font-family:var(--font-display); font-style:italic; font-size:1.3rem; opacity:0.92;}
   .footer-links{
     display:flex; justify-content:center; gap:0.4rem 2rem; flex-wrap:wrap;
@@ -709,7 +709,7 @@
     color:inherit; overflow:hidden; margin-top:2rem;
     transition:border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
   }
-  .feature-card:hover{border-color:var(--blue-br); box-shadow:8px 8px 0 rgba(59,76,217,0.14); transform:translateY(-3px);}
+  .feature-card:hover{border-color:var(--blue-br); box-shadow:8px 8px 0 rgba(16,80,208,0.14); transform:translateY(-3px);}
   .feature-card img{width:100%; height:100%; min-height:300px; max-height:440px; object-fit:cover;}
   .feature-text{display:flex; flex-direction:column; justify-content:center; gap:0.5rem; padding:clamp(1.6rem,4vw,3rem);}
   .feature-text h3{font-size:clamp(1.9rem,3.4vw,2.6rem); font-weight:600; margin:0.2rem 0 0.4rem;}
@@ -862,7 +862,7 @@
     content:""; position:absolute; width:2px; height:26px; background:currentColor; transform:rotate(45deg); border-radius:1px;
   }
   .sound-toggle[data-playing="true"]{animation:note-pulse 1.8s ease-in-out infinite;}
-  @keyframes note-pulse{0%,100%{box-shadow:0 0 0 0 rgba(59,76,217,0.45);}50%{box-shadow:0 0 0 10px rgba(59,76,217,0);}}
+  @keyframes note-pulse{0%,100%{box-shadow:0 0 0 0 rgba(16,80,208,0.45);}50%{box-shadow:0 0 0 10px rgba(16,80,208,0);}}
   @media (prefers-reduced-motion:reduce){.sound-toggle[data-playing="true"]{animation:none;}}
 
   /* contacto: redes numa só linha */
@@ -926,6 +926,25 @@
   .frame .placeholder{position:relative; min-height:280px;}
 
 
+
+  /* ===== v15: identidade renovada (novo logotipo) ===== */
+  .hero-emblem{
+    position:absolute; z-index:0; pointer-events:none;
+    right:clamp(1.5rem,6vw,6.5rem); top:calc(50% + var(--header-h) / 2);
+    width:clamp(230px,30vw,500px); transform:translateY(-50%);
+  }
+  .hero-emblem::before{
+    content:""; position:absolute; inset:-14%; border-radius:50%;
+    background:radial-gradient(circle closest-side,rgba(247,250,244,0.9) 0%,rgba(247,250,244,0.65) 55%,rgba(247,250,244,0) 100%);
+  }
+  .hero-emblem img{
+    position:relative; width:100%; height:auto;
+    filter:drop-shadow(0 16px 26px rgba(13,58,36,0.26));
+    animation:emblem-float 9s ease-in-out infinite;
+  }
+  @keyframes emblem-float{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+  @media (prefers-reduced-motion:reduce){ .hero-emblem img{animation:none;} }
+  @media (max-width:900px){ .hero-emblem{display:none;} }
 </style>
 </head>
 <body>
@@ -936,7 +955,7 @@
     <path d="M0,0 H296 C334,0 334,40 296,60 C260,80 190,88 0,88 Z" fill="#FFFFFF" fill-opacity="0.78"/>
   </svg>
   <div class="header-inner">
-    <a href="#home" class="brand" aria-label="MM Arts"><img src="assets/images/logo.png" alt="MM Arts logo" class="brand-logo"></a>
+    <a href="#home" class="brand" aria-label="MM Arts"><img src="assets/images/logo.png?v=2" alt="MM Arts logo" class="brand-logo"></a>
     <div class="nav-group">
       <input type="checkbox" id="nav-toggle">
       <label for="nav-toggle" class="nav-burger" aria-label="Menu">☰</label>
@@ -979,11 +998,12 @@
   <!-- ============================ ABERTURA ============================ -->
   <section class="hero">
     <svg class="hero-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
-      <path d="M1330,170 L1392,212 L1322,234 Z" stroke="#3B4CD9" stroke-width="1.6" stroke-linejoin="round"/>
-      <circle cx="1396" cy="470" r="18" stroke="#3B4CD9" stroke-width="1.6"/>
-      <path d="M1440,800 C1350,808 1290,850 1272,900 L1440,900 Z" fill="#4F7F48" fill-opacity="0.72"/>
-      <path d="M0,850 C50,858 88,876 98,900 L0,900 Z" fill="#4F7F48" fill-opacity="0.55"/>
+      <path d="M1330,170 L1392,212 L1322,234 Z" stroke="#1050D0" stroke-width="1.6" stroke-linejoin="round"/>
+      <circle cx="1396" cy="470" r="18" stroke="#1050D0" stroke-width="1.6"/>
+      <path d="M1440,800 C1350,808 1290,850 1272,900 L1440,900 Z" fill="#3E8A3A" fill-opacity="0.72"/>
+      <path d="M0,850 C50,858 88,876 98,900 L0,900 Z" fill="#3E8A3A" fill-opacity="0.55"/>
     </svg>
+    <div class="hero-emblem" aria-hidden="true"><img src="assets/images/logo-tartaruga.png?v=2" alt="" width="800" height="822"></div>
     <div class="wrap hero-inner">
       <span class="eyebrow" data-i18n="hero_eyebrow">Plataforma de Arte Contemporânea</span>
       <h1>MM Arts</h1>
@@ -1332,7 +1352,7 @@
 
 <footer>
   <div class="wrap footer-inner">
-    <img src="assets/images/logo.png" alt="MM Arts logo">
+    <img src="assets/images/logo.png?v=2" alt="MM Arts logo">
     <p class="tag" data-i18n="hero_sub">Art Without Limits</p>
     <div class="footer-links">
       <a href="#migma" data-i18n="nav_artist">Migma</a>
